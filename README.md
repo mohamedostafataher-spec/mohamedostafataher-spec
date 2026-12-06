@@ -1,16 +1,15 @@
-## Hi there 👋
+# Mohamed Salem · محمد سالم
 
-<!--
-**mohamedostafataher-spec/mohamedostafataher-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer in Cairo. I build Arabic-first web products: RTL storefronts, dashboards and landing pages with React, TypeScript and Supabase.
 
-Here are some ideas to get you started:
+## Live projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Sulta · سولته** — an online store for women's cotton pajamas built for the Saudi market: Arabic RTL storefront, product and collection pages, cart, order on WhatsApp, cash on delivery and bank transfer, an orders/products/coupons dashboard, a blog and SEO with a generated sitemap. React + TypeScript + Vite + Supabase, deployed on Vercel.
+
+- Store: https://sulta.vercel.app/
+- Portfolio and case studies: https://mohamedmostafa-one.vercel.app/
+
+## Elsewhere
+
+- Store Instagram: @sultabrand
+- GitHub: https://github.com/mohamedostafataher-spec
